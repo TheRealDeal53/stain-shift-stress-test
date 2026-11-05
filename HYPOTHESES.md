@@ -1,0 +1,31 @@
+# Pre-registered hypotheses and analysis plan
+
+Written on 2026-11-05, before any model was trained or evaluated. The git
+history of this file is the timestamp. Results that contradict these
+hypotheses are reported as-is.
+
+## Hypotheses
+
+| ID | Hypothesis | Test |
+|----|------------|------|
+| H1 | Accuracy drops sharply once a stain changes by more than about ±30% (α outside 0.7–1.3). | Breaking point (first α where accuracy < 90% of clean) lies within 0.7–1.3 for the un-augmented models. |
+| H2 | Hematoxylin shifts hurt more than eosin shifts, because nuclei carry most of the diagnostic signal. | Mean accuracy over the H-only sweep is lower than over the E-only sweep, by more than 2× the seed std. |
+| H3 | Stain augmentation substantially reduces the drop. | Robustness score improves by ≥ 10 accuracy points vs. no augmentation, with ≤ 1 point clean-accuracy loss. |
+| H4 | The pretrained ResNet-18 is more robust than the small CNN trained from scratch. | Higher robustness score, non-overlapping seed ranges. |
+| H5 | Models stay confidently wrong under shift. | ECE rises as accuracy falls; temperature scaling fitted on clean validation data does not fix it. |
+| H6 | A frozen pathology foundation model (Phikon) with a linear probe is more robust than both CNNs. | Higher robustness score than both un-augmented CNNs. |
+| H7 | Simulated robustness predicts real-world stain robustness. | Across all trained models, robustness score correlates positively with accuracy on real, independently stained data (Kather 2016). |
+
+## Definitions (fixed in advance)
+
+- **Clean accuracy**: test accuracy with no shift.
+- **Breaking point**: for each sweep direction (α < 1 and α > 1), the α
+  closest to 1 at which accuracy falls below 90% of clean accuracy.
+- **Robustness score**: mean accuracy over the 5 × 5 joint grid
+  α_H, α_E ∈ {0.5, 0.75, 1.0, 1.25, 1.5}.
+- **Shift size for the control comparison**: mean CIE76 ΔE between original
+  and shifted test images. Stain shifts and brightness/contrast shifts are
+  compared at matched ΔE, not matched α.
+- **Seeds**: 0, 1, 2. Every number is reported as mean ± std over seeds.
+- **Model selection**: best validation accuracy within 10 epochs, early
+  stopping with patience 3. The test set is never used for any decision.
