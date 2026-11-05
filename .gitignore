@@ -8,3 +8,6 @@ data/
 results/checkpoints/
 results/features/
 .DS_Store
+app/models/
+app/examples/
+app/stainshift/
