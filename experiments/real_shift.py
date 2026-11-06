@@ -34,6 +34,23 @@ def predict(model, x_uint8, device, preprocess=None, batch=512):
     return torch.cat(preds)
 
 
+def _matched_error(ours, our_y, theirs, their_y):
+    """MAE after pairing each MedMNIST image with its nearest resized image of the same class.
+
+    Used when the zip's file order doesn't match PathMNIST's order. Pairs are
+    found on 8 x 8 thumbnails, then the error is measured at full 64 px.
+    """
+    errs, exact = [], []
+    for c in their_y.unique():
+        a, b = ours[our_y == c].float(), theirs[their_y == c].float()
+        ta = torch.nn.functional.avg_pool2d(a, 8).flatten(1)
+        tb = torch.nn.functional.avg_pool2d(b, 8).flatten(1)
+        nn = torch.cdist(tb, ta).argmin(1)
+        errs.append((a[nn] - b).abs().mean(dim=(1, 2, 3)))
+        exact.append((a[nn] == b).float().mean(dim=(1, 2, 3)))
+    return torch.cat(errs).mean().item(), torch.cat(exact).mean().item()
+
+
 def resize_check():
     """Mean absolute pixel difference between our resize and MedMNIST's, per method."""
     if not CRCVAL_ZIP.exists():
@@ -43,12 +60,13 @@ def resize_check():
     rows = []
     for method in RESAMPLE:
         x, folders, _ = read_zip(CRCVAL_ZIP, 64, method)
-        same_order = len(x) == len(test_x) and torch.equal(nct_labels(folders), test_y)
+        labels = nct_labels(folders)
+        same_order = len(x) == len(test_x) and torch.equal(labels, test_y)
         if same_order:
             mae = (x.float() - test_x.float()).abs().mean().item()
             exact = (x == test_x).float().mean().item()
         else:
-            mae = exact = float("nan")
+            mae, exact = _matched_error(x, labels, test_x, test_y)
         rows.append({"method": method, "same_order": same_order, "mae": mae, "exact_pixels": exact})
         print(rows[-1], flush=True)
     df = pd.DataFrame(rows)

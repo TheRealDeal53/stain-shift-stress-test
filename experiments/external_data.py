@@ -52,7 +52,8 @@ def read_zip(path: Path, size: int, method: str = "bicubic", limit: Optional[int
     cache = PROCESSED / f"{path.stem}_{size}_{method}{'_' + str(limit) if limit else ''}.npz"
     if cache.exists():
         d = np.load(cache, allow_pickle=True)
-        return torch.from_numpy(d["x"]), list(d["folders"]), list(d["names"])
+        x = torch.from_numpy(d["x"]).permute(0, 3, 1, 2).contiguous()
+        return x, [str(f) for f in d["folders"]], [str(n) for n in d["names"]]
     PROCESSED.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(path) as zf:
         names = _members(zf)
