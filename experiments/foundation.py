@@ -113,11 +113,25 @@ def sweep(enc, heads, device, grid="default", batch=256):
     return out
 
 
+def stratified_subset(y: torch.Tensor, n: int, seed: int = 0) -> torch.Tensor:
+    """Indices of ~n examples with the same class proportions as y."""
+    g = torch.Generator().manual_seed(seed)
+    idx = []
+    for c in y.unique():
+        members = torch.nonzero(y == c).view(-1)
+        k = round(n * len(members) / len(y))
+        idx.append(members[torch.randperm(len(members), generator=g)[:k]])
+    return torch.cat(idx).sort().values
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--aug-views", type=int, default=2,
-                   help="stain-shifted copies of the training set for the 'stain' probe")
-    p.add_argument("--grid", default="default")
+                   help="stain-shifted copies of the training subset for the 'stain' probe")
+    p.add_argument("--train-subset", type=int, default=20000,
+                   help="stratified training images for the linear probes (0 = all ~90k)")
+    p.add_argument("--grid", default="stain",
+                   help="shift grid for the sweep; 'stain' skips the brightness/contrast controls")
     p.add_argument("--skip-sweep", action="store_true")
     args = p.parse_args()
 
@@ -125,9 +139,14 @@ def main():
     data = load_data()
     enc = encoder_on(device)
     (tx, ty), (vx, vy) = data["train"], data["val"]
-    feats = {"train": extract(enc, tx, ty, "train_clean", device),
+    if args.train_subset and args.train_subset < len(ty):
+        keep = stratified_subset(ty, args.train_subset)
+        tx, ty = tx[keep], ty[keep]
+        print(f"linear probes use a stratified subset of {len(ty)} training images")
+    tag = f"train{len(ty)}"  # cache key includes the subset size
+    feats = {"train": extract(enc, tx, ty, f"{tag}_clean", device),
              "val": extract(enc, vx, vy, "val_clean", device)}
-    views = [extract(enc, tx, ty, f"train_stain_v{k}", device, aug_seed=100 + k)
+    views = [extract(enc, tx, ty, f"{tag}_stain_v{k}", device, aug_seed=100 + k)
              for k in range(args.aug_views)]
 
     heads = {}
