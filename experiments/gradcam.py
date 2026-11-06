@@ -66,7 +66,7 @@ def panel(x, y, results, title, path, per_class):
             a0.imshow(img[r])
             a1.imshow(overlay(img[r], heat[r]))
             ok = pred[r] == y[r]
-            a1.set_title(("✓ " if ok else "✗ ") + CLASS_NAMES[pred[r]], fontsize=6,
+            a1.set_title(CLASS_NAMES[pred[r]] + ("" if ok else " (wrong)"), fontsize=6,
                          color=INK_2 if ok else "#d03b3b", pad=2)
             if r == 0:
                 a0.set_title(sname, fontsize=7, pad=12, loc="left")
@@ -78,9 +78,10 @@ def panel(x, y, results, title, path, per_class):
                     s.set_visible(False)
         if r % per_class == 0:
             axes[r, 0].set_ylabel(CLASS_NAMES[y[r]], fontsize=7, rotation=0, ha="right", va="center")
-    fig.suptitle(title, fontsize=10, x=0.01, ha="left")
-    fig.tight_layout(pad=0.3)
-    fig.savefig(path)
+    fig.suptitle(title + "  (left: shifted image, right: Grad-CAM overlay and prediction)",
+                 fontsize=9, x=0.01, ha="left")
+    fig.tight_layout(pad=0.3, rect=(0, 0, 1, 1 - 0.5 / (n_rows * 1.15)))
+    fig.savefig(path, dpi=110)
     plt.close(fig)
 
 
