@@ -59,7 +59,7 @@ def fit_temperature(logits: torch.Tensor, y: torch.Tensor) -> float:
         return loss
 
     opt.step(closure)
-    return float(log_t.exp())
+    return log_t.detach().exp().item()
 
 
 def reliability_tables():

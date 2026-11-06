@@ -56,8 +56,8 @@ def fig_examples():
         ax.set_xticks([]); ax.set_yticks([]); ax.grid(False)
         for s in ax.spines.values():
             s.set_visible(False)
-    fig.text(0.29, 0.995, "Hematoxylin only", ha="center", fontsize=10, weight="semibold")
-    fig.text(0.74, 0.995, "Eosin only", ha="center", fontsize=10, weight="semibold")
+    fig.text(0.29, 0.995, "Hematoxylin only", ha="center", fontsize=10, weight="bold")
+    fig.text(0.74, 0.995, "Eosin only", ha="center", fontsize=10, weight="bold")
     fig.tight_layout(pad=0.4)
     save(fig, "fig1_examples.png")
 
@@ -71,6 +71,7 @@ def fig_robustness_curves():
         plot_robustness_curve(ax, {DISPLAY[a]: sweeps(a, "none") for a in archs}, fam,
                               colors={DISPLAY[a]: ARCH_COLOR[a] for a in archs})
         ax.set_title(f"{fam.capitalize()} shift")
+    axes[1].set_ylabel("")
     axes[0].set_ylim(0, 1)
     axes[0].legend(loc="lower center")
     fig.suptitle("Accuracy under single-stain shifts (no augmentation, ±1 std over 3 seeds)",
@@ -85,9 +86,11 @@ def fig_heatmaps():
         return
     fig, axes = plt.subplots(1, len(archs), figsize=(4.2 * len(archs), 4.2))
     axes = np.atleast_1d(axes)
-    for ax, a in zip(axes, archs):
+    for i, (ax, a) in enumerate(zip(axes, archs)):
         im = plot_shift_heatmap(ax, sweeps(a, "none"))
         ax.set_title(DISPLAY[a])
+        if i:
+            ax.set_ylabel("")
     fig.colorbar(im, ax=axes, shrink=0.8, label="Accuracy")
     fig.suptitle("Accuracy over the joint α_H × α_E grid (no augmentation, mean of 3 seeds)",
                  x=0.01, ha="left", fontsize=11)
@@ -106,6 +109,8 @@ def fig_augmentation():
             plot_robustness_curve(ax, res, fam, colors={DISPLAY[g]: AUG_COLOR[g] for g in AUG_COLOR})
             ax.set_title(f"{DISPLAY[a]}: {fam} shift")
             ax.set_ylim(0, 1)
+            if c:
+                ax.set_ylabel("")
         axes[r, 0].legend(loc="lower center")
     fig.suptitle("Does augmentation fix it? (±1 std over 3 seeds)", x=0.01, ha="left", fontsize=11)
     fig.tight_layout()

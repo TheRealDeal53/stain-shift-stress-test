@@ -41,6 +41,8 @@ def per_run() -> pd.DataFrame:
 def fmt(m, s, pct=True):
     if np.isnan(m):
         return "n/a"
+    if np.isnan(s):  # a single seed
+        return f"{100 * m:.1f}" if pct else f"{m:.2f}"
     return f"{100 * m:.1f} ± {100 * s:.1f}" if pct else f"{m:.2f} ± {s:.2f}"
 
 
@@ -57,10 +59,16 @@ def hypotheses(runs: pd.DataFrame) -> list:
             el = r.eosin_break_low.mean(); eh = r.eosin_break_high.mean()
             lines.append(f"{DISPLAY[arch]}: H breaks at {bl:.2f} / {bh:.2f}, E at {el:.2f} / {eh:.2f} "
                          "(mean over seeds; NaN = never within 0.5-1.5)")
-    within = [v for arch in ("smallcnn", "resnet18") for v in
-              g(arch, "none")[["hematoxylin_break_low", "eosin_break_low"]].to_numpy().ravel()]
-    ok = len(within) and np.nanmean([0.7 <= v for v in within if not np.isnan(v)] or [0]) >= 0.5
-    out.append(("H1", "Sharp drop beyond ±30%", "supported" if ok else "not supported", lines))
+    # Pre-registered test: the breaking point lies within 0.7-1.3. Each (model, stain, side)
+    # mean breaking point counts; NaN (never breaks inside the grid) counts as outside.
+    points = [g(arch, "none")[f"{stain}_break_{side}"].mean()
+              for arch in ("smallcnn", "resnet18") if len(g(arch, "none"))
+              for stain in ("hematoxylin", "eosin") for side in ("low", "high")]
+    inside = [0.7 <= p <= 1.3 for p in points if not np.isnan(p)]
+    share = sum(inside) / len(points) if points else 0
+    lines.append(f"{sum(inside)} of {len(points)} breaking points fall within α = 0.7–1.3")
+    out.append(("H1", "Sharp drop beyond ±30%",
+                "supported" if share > 0.5 else ("mixed" if share > 0 else "not supported"), lines))
 
     # H2: H hurts more than E.
     lines, verdicts = [], []

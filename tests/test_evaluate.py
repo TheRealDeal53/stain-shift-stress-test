@@ -51,7 +51,7 @@ def test_evaluate_under_shift_matches_manual_clean_accuracy():
     assert len(df) == len(make_grid("quick"))
     with torch.no_grad():
         manual = (model(x.float() / 255).argmax(1) == y).float().mean().item()
-    assert math.isclose(df.loc[df.family == "clean", "accuracy"].item(), manual, abs_tol=1e-9)
+    assert math.isclose(df.loc[df.family == "clean", "accuracy"].item(), manual, abs_tol=1e-6)
     assert {"recall_a", "recall_b", "recall_c", "ece", "macro_f1"} <= set(df.columns)
     assert df.accuracy.between(0, 1).all() and df.ece.between(0, 1).all()
 

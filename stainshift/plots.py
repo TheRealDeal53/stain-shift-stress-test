@@ -22,8 +22,9 @@ def use_style():
 
     mpl.rcParams.update({
         "figure.facecolor": SURFACE, "axes.facecolor": SURFACE, "savefig.facecolor": SURFACE,
-        "font.family": ["system-ui", "Helvetica Neue", "Arial", "DejaVu Sans"],
-        "font.size": 10, "axes.titlesize": 11, "axes.titleweight": "semibold",
+        "font.family": "sans-serif",
+        "font.sans-serif": ["Helvetica Neue", "Helvetica", "Arial", "DejaVu Sans"],
+        "font.size": 10, "axes.titlesize": 11, "axes.titleweight": "bold",
         "axes.labelcolor": INK_2, "axes.edgecolor": AXIS, "axes.linewidth": 0.8,
         "axes.spines.top": False, "axes.spines.right": False,
         "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.6,

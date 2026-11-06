@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import os
 import random
 import sys
 from functools import lru_cache
@@ -16,8 +17,9 @@ sys.path.insert(0, str(ROOT))
 from stainshift.data import CLASS_NAMES, Normalize, channel_stats, load_pathmnist  # noqa: E402
 from stainshift.models import build_model  # noqa: E402
 
-DATA = ROOT / "data" / "raw"
-RESULTS = ROOT / "results"
+# Overridable so smoke tests can run on synthetic data without touching real results.
+DATA = Path(os.environ.get("STAINSHIFT_DATA", ROOT / "data" / "raw"))
+RESULTS = Path(os.environ.get("STAINSHIFT_RESULTS", ROOT / "results"))
 CKPT = RESULTS / "checkpoints"
 CSV = RESULTS / "csv"
 FIG = RESULTS / "figures"
