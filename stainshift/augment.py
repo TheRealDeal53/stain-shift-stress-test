@@ -37,7 +37,7 @@ class RandomStainShift(nn.Module):
     Input: float tensor in [0, 1], shape (3, H, W) or (N, 3, H, W).
     """
 
-    def __init__(self, scale: Range = (0.7, 1.3), bias: Range = (-0.05, 0.05),
+    def __init__(self, scale: Range = (0.7, 1.3), bias: Range = (-0.02, 0.02),
                  p: float = 1.0, generator: Optional[torch.Generator] = None):
         super().__init__()
         self.scale, self.bias, self.p, self.generator = scale, bias, p, generator

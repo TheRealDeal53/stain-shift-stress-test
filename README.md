@@ -45,7 +45,7 @@ Train with stain augmentation (works per image or on whole GPU batches):
 
 ```python
 from stainshift import RandomStainShift
-aug = RandomStainShift(scale=(0.7, 1.3), bias=(-0.05, 0.05))
+aug = RandomStainShift(scale=(0.7, 1.3), bias=(-0.02, 0.02))
 x = aug(x)   # before normalisation
 ```
 
