@@ -33,7 +33,8 @@ SEEDS = (0, 1, 2)
 LR = {"smallcnn": 1e-3, "resnet18": 1e-4}
 DISPLAY = {"smallcnn": "SmallCNN", "resnet18": "ResNet-18", "phikon": "Phikon (frozen)",
            "none": "No augmentation", "colorjitter": "ColorJitter", "stain": "Stain augmentation"}
-STAIN_AUG = dict(scale=(0.7, 1.3), bias=(-0.05, 0.05))
+# Bias ±0.02 (not ±0.05): matches ColorJitter's mean ΔE; see HYPOTHESES.md, amendment 1.
+STAIN_AUG = dict(scale=(0.7, 1.3), bias=(-0.02, 0.02))
 JITTER_AUG = dict(brightness=0.3, contrast=0.3, saturation=0.3, hue=0.05)
 
 

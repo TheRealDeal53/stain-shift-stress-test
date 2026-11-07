@@ -29,3 +29,25 @@ hypotheses are reported as-is.
 - **Seeds**: 0, 1, 2. Every number is reported as mean ± std over seeds.
 - **Model selection**: best validation accuracy within 10 epochs, early
   stopping with patience 3. The test set is never used for any decision.
+
+## Amendment 1 (2026-11-06, before any model was trained on real data)
+
+**Stain-augmentation bias range changed from ±0.05 to ±0.02.** The scale
+range (0.7–1.3) is unchanged.
+
+Measured on 400 random PathMNIST images: the hematoxylin concentration
+averages 0.024 (99th percentile 0.078), so a ±0.05 offset is about twice the
+typical amount of stain. Mean colour change per augmented image:
+
+| Augmentation | Mean ΔE | 95th pct ΔE |
+|---|---|---|
+| Stain, bias ±0.05 (original plan) | 28.2 | 54.7 |
+| Stain, bias ±0.02 (**used**) | 13.5 | 26.5 |
+| ColorJitter(0.3, 0.3, 0.3, 0.05) (**used**) | 12.8 | 22.5 |
+| Strongest test shift (α_H = 0.5) | 7.6 | – |
+
+With ±0.05, eosin offsets turn tissue green or magenta (ΔE up to 49), far
+outside the test grid and far stronger than the ColorJitter baseline. ±0.02
+makes the two augmentations equally strong on average, so E3 compares the
+*kind* of colour change rather than its size. This was decided from image
+statistics only; no model had been evaluated.

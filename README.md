@@ -65,7 +65,7 @@ Hypotheses and every metric definition were **written down and committed before 
 | Data | PathMNIST at 64 × 64: 89,996 train / 10,004 val / 7,180 test (test = different patients) |
 | Models | SmallCNN from scratch (3 conv blocks); ImageNet-pretrained ResNet-18 (max-pool removed for 64 px); frozen **Phikon** pathology foundation model + linear probe (trained on a stratified 20k-image subset; swept over the stain grid) |
 | Training | Adam, batch 128, ≤ 10 epochs with early stopping on validation accuracy, random flips, **3 seeds each** |
-| Variants | no colour augmentation · torchvision-style ColorJitter · random stain shift (α ∈ [0.7, 1.3], β ∈ [−0.05, 0.05]) |
+| Variants | no colour augmentation · torchvision-style ColorJitter · random stain shift (α ∈ [0.7, 1.3], β ∈ [−0.02, 0.02]; strength matched to ColorJitter, see [amendment](HYPOTHESES.md#amendment-1-2026-11-06-before-any-model-was-trained-on-real-data)) |
 | Real stain variation | **Kather 2016** (independent cohort, never normalised) and **NCT-CRC-HE-100K-NONORM** (the training patches *before* normalisation) |
 
 Experiments: **E1** baseline · **E2** shift sweep · **E3** augmentation · **E4** Grad-CAM · **E5** calibration · **E6** foundation model · **E7** real-world validation.
