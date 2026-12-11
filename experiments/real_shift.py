@@ -15,6 +15,8 @@
 """
 from __future__ import annotations
 
+import zipfile
+
 import pandas as pd
 import torch
 
@@ -103,7 +105,7 @@ def main():
     datasets["kather2016_64px"] = (k64, accept64, cls64)
     k43, accept43, cls43 = kather2016(43, method)
     datasets["kather2016_scale_matched"] = (k43, accept43, cls43)
-    if NONORM_ZIP.exists():
+    if zipfile.is_zipfile(NONORM_ZIP):  # False if missing or only partly downloaded
         nx, folders, _ = read_zip(NONORM_ZIP, 64, method)
         ny = nct_labels(folders)
         datasets["nonorm"] = (nx, torch.nn.functional.one_hot(ny, 9).bool(), [NCT_CODES[i] for i in ny])
@@ -113,7 +115,7 @@ def main():
         datasets["nonorm_reference_normalized"] = (
             nx_norm, torch.nn.functional.one_hot(ny_norm, 9).bool(), [NCT_CODES[i] for i in ny_norm])
     else:
-        print("NONORM zip not found: skipping the paired real-stain test")
+        print("NONORM zip missing or incomplete: skipping the paired real-stain test")
 
     rows = []
     for name, model, pre in models(device):

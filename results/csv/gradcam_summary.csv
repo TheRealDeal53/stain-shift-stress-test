@@ -1,0 +1,37 @@
+run,shift,flipped,n,cam_corr,nuclei_focus
+resnet18_none_s0,E only α=0.5,False,339,0.86490256,0.27495682
+resnet18_none_s0,E only α=0.5,True,111,0.3770152,0.25389194
+resnet18_none_s0,H only α=0.5,False,375,0.87546617,0.27341065
+resnet18_none_s0,H only α=0.5,True,75,0.2619793,0.2556614
+resnet18_none_s0,clean,False,450,1.0,0.26961467
+resnet18_none_s0,mild (α=0.7),False,343,0.883591,0.27464613
+resnet18_none_s0,mild (α=0.7),True,107,0.3397149,0.2616623
+resnet18_none_s0,strong (α=0.5),False,259,0.84095895,0.28368106
+resnet18_none_s0,strong (α=0.5),True,191,0.440573,0.25827733
+resnet18_stain_s0,E only α=0.5,False,436,0.9815842,0.27154258
+resnet18_stain_s0,E only α=0.5,True,14,0.063028105,0.25140426
+resnet18_stain_s0,H only α=0.5,False,425,0.9262808,0.2731305
+resnet18_stain_s0,H only α=0.5,True,25,0.25992584,0.2478709
+resnet18_stain_s0,clean,False,450,1.0,0.27123445
+resnet18_stain_s0,mild (α=0.7),False,437,0.96918917,0.27229548
+resnet18_stain_s0,mild (α=0.7),True,13,0.31051764,0.2522295
+resnet18_stain_s0,strong (α=0.5),False,412,0.9070431,0.2732355
+resnet18_stain_s0,strong (α=0.5),True,38,0.315837,0.24720815
+smallcnn_none_s0,E only α=0.5,False,283,0.9141822,0.29508054
+smallcnn_none_s0,E only α=0.5,True,167,0.1889877,0.263777
+smallcnn_none_s0,H only α=0.5,False,351,0.80864966,0.2866622
+smallcnn_none_s0,H only α=0.5,True,99,0.2551154,0.28943086
+smallcnn_none_s0,clean,False,450,1.0,0.27760866
+smallcnn_none_s0,mild (α=0.7),False,319,0.8961691,0.2968775
+smallcnn_none_s0,mild (α=0.7),True,131,0.1259881,0.28836703
+smallcnn_none_s0,strong (α=0.5),False,219,0.78165776,0.3116363
+smallcnn_none_s0,strong (α=0.5),True,231,0.21320373,0.2940826
+smallcnn_stain_s0,E only α=0.5,False,428,0.988671,0.29238808
+smallcnn_stain_s0,E only α=0.5,True,22,0.38337106,0.28739852
+smallcnn_stain_s0,H only α=0.5,False,364,0.862979,0.28911155
+smallcnn_stain_s0,H only α=0.5,True,86,0.252721,0.2724991
+smallcnn_stain_s0,clean,False,450,1.0,0.2894437
+smallcnn_stain_s0,mild (α=0.7),False,417,0.9553055,0.29149616
+smallcnn_stain_s0,mild (α=0.7),True,33,0.3290379,0.2776665
+smallcnn_stain_s0,strong (α=0.5),False,348,0.85977066,0.29345384
+smallcnn_stain_s0,strong (α=0.5),True,102,0.21786824,0.27347872

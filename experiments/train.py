@@ -5,6 +5,7 @@
 --aug none         flips only (E1 baseline)
 --aug colorjitter  flips + per-image ColorJitter (E3 comparison)
 --aug stain        flips + random H&E stain shift (E3 fix)
+--aug combined     flips + stain shift, then ColorJitter (exploratory, added after the results)
 """
 from __future__ import annotations
 
@@ -35,7 +36,7 @@ def accuracy(model, loader, norm) -> float:
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--arch", choices=["smallcnn", "resnet18"], required=True)
-    p.add_argument("--aug", choices=["none", "colorjitter", "stain"], default="none")
+    p.add_argument("--aug", choices=["none", "colorjitter", "stain", "combined"], default="none")
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--epochs", type=int, default=10)
     p.add_argument("--patience", type=int, default=3)
@@ -59,7 +60,10 @@ def main():
     norm = normalizer(device)
     aug = {"none": None,
            "colorjitter": BatchColorJitter(**JITTER_AUG, generator=g),
-           "stain": RandomStainShift(**STAIN_AUG, generator=g)}[args.aug]
+           "stain": RandomStainShift(**STAIN_AUG, generator=g),
+           # Dye changes first, then scanner-like brightness/contrast/saturation/hue changes.
+           "combined": torch.nn.Sequential(RandomStainShift(**STAIN_AUG, generator=g),
+                                           BatchColorJitter(**JITTER_AUG, generator=g))}[args.aug]
 
     model = build_model(args.arch).to(device)
     opt = torch.optim.Adam(model.parameters(), lr=LR[args.arch])

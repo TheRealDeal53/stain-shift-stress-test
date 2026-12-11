@@ -11,14 +11,14 @@ import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 import torch  # noqa: E402
 
-from common import CLASS_NAMES, CSV, DISPLAY, FIG, SEEDS, load_data  # noqa: E402
+from common import AUGS, CLASS_NAMES, CSV, DISPLAY, FIG, SEEDS, load_data  # noqa: E402
 from stainshift import ShiftSpec, apply_shift  # noqa: E402
 from stainshift.plots import (AXIS, INK_2, MARKERS, MUTED, SERIES, plot_confusion,  # noqa: E402
                               plot_reliability, plot_robustness_curve, plot_shift_heatmap,
                               use_style)
 
 ARCH_COLOR = {"smallcnn": SERIES[0], "resnet18": SERIES[1], "phikon": SERIES[2]}
-AUG_COLOR = {"none": SERIES[0], "colorjitter": SERIES[1], "stain": SERIES[2]}
+AUG_COLOR = {"none": SERIES[0], "colorjitter": SERIES[1], "stain": SERIES[2], "combined": SERIES[3]}
 
 
 def sweeps(arch, aug):
@@ -103,7 +103,7 @@ def fig_augmentation():
         return
     fig, axes = plt.subplots(len(archs), 2, figsize=(10, 3.4 * len(archs)), sharey=True, squeeze=False)
     for r, a in enumerate(archs):
-        res = {DISPLAY[g]: sweeps(a, g) for g in ("none", "colorjitter", "stain") if sweeps(a, g)}
+        res = {DISPLAY[g]: sweeps(a, g) for g in AUGS if sweeps(a, g)}
         for c, fam in enumerate(("hematoxylin", "eosin")):
             ax = axes[r, c]
             plot_robustness_curve(ax, res, fam, colors={DISPLAY[g]: AUG_COLOR[g] for g in AUG_COLOR})
@@ -235,7 +235,7 @@ def fig_real_vs_simulated():
         d["arch"] = d.run.str.rsplit("_", n=2).str[0]
         d["aug"] = d.run.str.rsplit("_", n=2).str[1]
         for a in ("smallcnn", "resnet18", "phikon"):
-            for j, g in enumerate(("none", "colorjitter", "stain")):
+            for j, g in enumerate(AUGS):
                 dd = d[(d.arch == a) & (d.aug == g)]
                 if len(dd):
                     ax.scatter(dd.robustness_score, dd.accuracy, s=46, color=ARCH_COLOR[a], marker=MARKERS[j],
@@ -244,6 +244,7 @@ def fig_real_vs_simulated():
         ax.set_title(f"{titles[dname]}: Spearman ρ = {rho:.2f}")
         ax.set_xlabel("Simulated robustness score")
         ax.set_ylabel("Accuracy on real stain variation")
+        ax.margins(y=0.08)  # keep the top markers inside the frame
     axes[0, -1].legend(fontsize=7, loc="lower right")
     fig.tight_layout()
     save(fig, "fig10_real_vs_simulated.png")
@@ -255,7 +256,7 @@ def fig_training_curves():
     from common import CKPT
     fig, axes = plt.subplots(1, 2, figsize=(10, 3.6), sharey=True)
     for ax, a in zip(axes, ("smallcnn", "resnet18")):
-        for g in ("none", "colorjitter", "stain"):
+        for g in AUGS:
             for s in SEEDS:
                 p = CKPT / f"{a}_{g}_s{s}.json"
                 if p.exists():

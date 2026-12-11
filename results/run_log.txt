@@ -1,0 +1,467 @@
+smallcnn_none_s0 epoch 1: loss 0.5301  val acc 0.9100  (37s)
+smallcnn_none_s0 epoch 2: loss 0.2451  val acc 0.9490  (77s)
+smallcnn_none_s0 epoch 3: loss 0.1971  val acc 0.9512  (115s)
+smallcnn_none_s0 epoch 4: loss 0.1704  val acc 0.9451  (151s)
+smallcnn_none_s0 epoch 5: loss 0.1506  val acc 0.9473  (187s)
+smallcnn_none_s0 epoch 6: loss 0.1355  val acc 0.9115  (222s)
+smallcnn_none_s0: early stop at epoch 6
+smallcnn_none_s0: best val acc 0.9512 at epoch 3
+smallcnn_colorjitter_s0 epoch 1: loss 0.8594  val acc 0.8247  (42s)
+smallcnn_colorjitter_s0 epoch 2: loss 0.4612  val acc 0.8722  (82s)
+smallcnn_colorjitter_s0 epoch 3: loss 0.3717  val acc 0.8957  (122s)
+smallcnn_colorjitter_s0 epoch 4: loss 0.3184  val acc 0.9217  (163s)
+smallcnn_colorjitter_s0 epoch 5: loss 0.2936  val acc 0.9254  (201s)
+smallcnn_colorjitter_s0 epoch 6: loss 0.2666  val acc 0.9255  (238s)
+smallcnn_colorjitter_s0 epoch 7: loss 0.2511  val acc 0.9184  (274s)
+smallcnn_colorjitter_s0 epoch 8: loss 0.2358  val acc 0.9412  (310s)
+smallcnn_colorjitter_s0 epoch 9: loss 0.2297  val acc 0.9352  (347s)
+smallcnn_colorjitter_s0 epoch 10: loss 0.2182  val acc 0.9382  (383s)
+smallcnn_colorjitter_s0: best val acc 0.9412 at epoch 8
+smallcnn_stain_s0 epoch 1: loss 0.7220  val acc 0.8725  (71s)
+smallcnn_stain_s0 epoch 2: loss 0.3824  val acc 0.8811  (142s)
+smallcnn_stain_s0 epoch 3: loss 0.3023  val acc 0.9234  (213s)
+smallcnn_stain_s0 epoch 4: loss 0.2594  val acc 0.9356  (282s)
+smallcnn_stain_s0 epoch 5: loss 0.2364  val acc 0.8644  (353s)
+smallcnn_stain_s0 epoch 6: loss 0.2218  val acc 0.9320  (424s)
+smallcnn_stain_s0 epoch 7: loss 0.2031  val acc 0.9356  (496s)
+smallcnn_stain_s0: early stop at epoch 7
+smallcnn_stain_s0: best val acc 0.9356 at epoch 4
+resnet18_none_s0 epoch 1: loss 0.1544  val acc 0.9830  (170s)
+resnet18_none_s0 epoch 2: loss 0.0566  val acc 0.9870  (341s)
+resnet18_none_s0 epoch 3: loss 0.0362  val acc 0.9905  (504s)
+resnet18_none_s0 epoch 4: loss 0.0291  val acc 0.9917  (671s)
+resnet18_none_s0 epoch 5: loss 0.0234  val acc 0.9918  (841s)
+resnet18_none_s0 epoch 6: loss 0.0208  val acc 0.9928  (1001s)
+resnet18_none_s0 epoch 7: loss 0.0181  val acc 0.9920  (1161s)
+resnet18_none_s0 epoch 8: loss 0.0156  val acc 0.9942  (1322s)
+resnet18_none_s0 epoch 9: loss 0.0135  val acc 0.9936  (1485s)
+resnet18_none_s0 epoch 10: loss 0.0143  val acc 0.9933  (1658s)
+resnet18_none_s0: best val acc 0.9942 at epoch 8
+resnet18_colorjitter_s0 epoch 1: loss 0.2653  val acc 0.9626  (176s)
+resnet18_colorjitter_s0 epoch 2: loss 0.1226  val acc 0.9765  (346s)
+resnet18_colorjitter_s0 epoch 3: loss 0.0887  val acc 0.9726  (515s)
+resnet18_colorjitter_s0 epoch 4: loss 0.0735  val acc 0.9818  (697s)
+resnet18_colorjitter_s0 epoch 5: loss 0.0621  val acc 0.9807  (873s)
+resnet18_colorjitter_s0 epoch 6: loss 0.0515  val acc 0.9836  (1050s)
+resnet18_colorjitter_s0 epoch 7: loss 0.0472  val acc 0.9877  (1227s)
+resnet18_colorjitter_s0 epoch 8: loss 0.0417  val acc 0.9855  (1404s)
+resnet18_colorjitter_s0 epoch 9: loss 0.0380  val acc 0.9881  (1575s)
+resnet18_colorjitter_s0 epoch 10: loss 0.0332  val acc 0.9870  (1741s)
+resnet18_colorjitter_s0: best val acc 0.9881 at epoch 9
+resnet18_stain_s0 epoch 1: loss 0.2221  val acc 0.9734  (212s)
+resnet18_stain_s0 epoch 2: loss 0.0960  val acc 0.9789  (424s)
+resnet18_stain_s0 epoch 3: loss 0.0672  val acc 0.9809  (636s)
+resnet18_stain_s0 epoch 4: loss 0.0520  val acc 0.9843  (847s)
+resnet18_stain_s0 epoch 5: loss 0.0473  val acc 0.9877  (1059s)
+resnet18_stain_s0 epoch 6: loss 0.0387  val acc 0.9894  (1268s)
+resnet18_stain_s0 epoch 7: loss 0.0354  val acc 0.9889  (1479s)
+resnet18_stain_s0 epoch 8: loss 0.0295  val acc 0.9899  (1688s)
+resnet18_stain_s0 epoch 9: loss 0.0272  val acc 0.9909  (2015s)
+resnet18_stain_s0 epoch 10: loss 0.0241  val acc 0.9913  (2351s)
+resnet18_stain_s0: best val acc 0.9913 at epoch 10
+smallcnn_none_s1 epoch 1: loss 0.5218  val acc 0.8926  (48s)
+smallcnn_none_s1 epoch 2: loss 0.2396  val acc 0.9549  (97s)
+smallcnn_none_s1 epoch 3: loss 0.1877  val acc 0.9186  (146s)
+smallcnn_none_s1 epoch 4: loss 0.1614  val acc 0.9528  (196s)
+smallcnn_none_s1 epoch 5: loss 0.1445  val acc 0.9587  (1780s)
+smallcnn_none_s1 epoch 6: loss 0.1302  val acc 0.9626  (1856s)
+smallcnn_none_s1 epoch 7: loss 0.1251  val acc 0.9583  (1918s)
+smallcnn_none_s1 epoch 8: loss 0.1173  val acc 0.9688  (1997s)
+smallcnn_none_s1 epoch 9: loss 0.1095  val acc 0.9755  (2078s)
+smallcnn_none_s1 epoch 10: loss 0.1059  val acc 0.9662  (2114s)
+smallcnn_none_s1: best val acc 0.9755 at epoch 9
+smallcnn_colorjitter_s1 epoch 1: loss 0.8814  val acc 0.7655  (68s)
+smallcnn_colorjitter_s1 epoch 2: loss 0.4677  val acc 0.8305  (128s)
+smallcnn_colorjitter_s1 epoch 3: loss 0.3683  val acc 0.9161  (203s)
+smallcnn_colorjitter_s1 epoch 4: loss 0.3112  val acc 0.9101  (275s)
+smallcnn_colorjitter_s1 epoch 5: loss 0.2868  val acc 0.9260  (343s)
+smallcnn_colorjitter_s1 epoch 6: loss 0.2645  val acc 0.9247  (423s)
+smallcnn_colorjitter_s1 epoch 7: loss 0.2476  val acc 0.9277  (501s)
+smallcnn_colorjitter_s1 epoch 8: loss 0.2344  val acc 0.9434  (576s)
+smallcnn_colorjitter_s1 epoch 9: loss 0.2251  val acc 0.9587  (640s)
+smallcnn_colorjitter_s1 epoch 10: loss 0.2128  val acc 0.9495  (682s)
+smallcnn_colorjitter_s1: best val acc 0.9587 at epoch 9
+smallcnn_stain_s1 epoch 1: loss 0.7282  val acc 0.8766  (75s)
+smallcnn_stain_s1 epoch 2: loss 0.3760  val acc 0.9146  (148s)
+smallcnn_stain_s1 epoch 3: loss 0.2895  val acc 0.9294  (217s)
+smallcnn_stain_s1 epoch 4: loss 0.2519  val acc 0.8933  (287s)
+smallcnn_stain_s1 epoch 5: loss 0.2273  val acc 0.9410  (355s)
+smallcnn_stain_s1 epoch 6: loss 0.2122  val acc 0.9368  (424s)
+smallcnn_stain_s1 epoch 7: loss 0.1976  val acc 0.9562  (494s)
+smallcnn_stain_s1 epoch 8: loss 0.1893  val acc 0.9567  (564s)
+smallcnn_stain_s1 epoch 9: loss 0.1776  val acc 0.9619  (634s)
+smallcnn_stain_s1 epoch 10: loss 0.1714  val acc 0.9642  (704s)
+smallcnn_stain_s1: best val acc 0.9642 at epoch 10
+resnet18_none_s1 epoch 1: loss 0.1525  val acc 0.9814  (163s)
+resnet18_none_s1 epoch 2: loss 0.0548  val acc 0.9847  (326s)
+resnet18_none_s1 epoch 3: loss 0.0355  val acc 0.9911  (489s)
+resnet18_none_s1 epoch 4: loss 0.0295  val acc 0.9912  (653s)
+resnet18_none_s1 epoch 5: loss 0.0239  val acc 0.9889  (819s)
+resnet18_none_s1 epoch 6: loss 0.0192  val acc 0.9907  (984s)
+resnet18_none_s1 epoch 7: loss 0.0196  val acc 0.9948  (1161s)
+resnet18_none_s1 epoch 8: loss 0.0161  val acc 0.9948  (1326s)
+resnet18_none_s1 epoch 9: loss 0.0146  val acc 0.9928  (1498s)
+resnet18_none_s1 epoch 10: loss 0.0139  val acc 0.9933  (1656s)
+resnet18_none_s1: early stop at epoch 10
+resnet18_none_s1: best val acc 0.9948 at epoch 7
+resnet18_colorjitter_s1 epoch 1: loss 0.2604  val acc 0.9666  (164s)
+resnet18_colorjitter_s1 epoch 2: loss 0.1203  val acc 0.9770  (329s)
+resnet18_colorjitter_s1 epoch 3: loss 0.0888  val acc 0.9824  (491s)
+resnet18_colorjitter_s1 epoch 4: loss 0.0704  val acc 0.9859  (665s)
+resnet18_colorjitter_s1 epoch 5: loss 0.0594  val acc 0.9855  (869s)
+resnet18_colorjitter_s1 epoch 6: loss 0.0512  val acc 0.9881  (1033s)
+resnet18_colorjitter_s1 epoch 7: loss 0.0438  val acc 0.9888  (1200s)
+resnet18_colorjitter_s1 epoch 8: loss 0.0404  val acc 0.9870  (1376s)
+resnet18_colorjitter_s1 epoch 9: loss 0.0361  val acc 0.9907  (1589s)
+resnet18_colorjitter_s1 epoch 10: loss 0.0322  val acc 0.9894  (1850s)
+resnet18_colorjitter_s1: best val acc 0.9907 at epoch 9
+resnet18_stain_s1 epoch 1: loss 0.2240  val acc 0.9728  (432s)
+resnet18_stain_s1 epoch 2: loss 0.0960  val acc 0.9793  (717s)
+resnet18_stain_s1 epoch 3: loss 0.0696  val acc 0.9854  (1020s)
+resnet18_stain_s1 epoch 4: loss 0.0532  val acc 0.9878  (1305s)
+resnet18_stain_s1 epoch 5: loss 0.0465  val acc 0.9887  (1535s)
+resnet18_stain_s1 epoch 6: loss 0.0410  val acc 0.9871  (1750s)
+resnet18_stain_s1 epoch 7: loss 0.0331  val acc 0.9908  (1964s)
+resnet18_stain_s1 epoch 8: loss 0.0310  val acc 0.9884  (2176s)
+resnet18_stain_s1 epoch 9: loss 0.0274  val acc 0.9910  (2407s)
+resnet18_stain_s1 epoch 10: loss 0.0260  val acc 0.9907  (2626s)
+resnet18_stain_s1: best val acc 0.9910 at epoch 9
+smallcnn_none_s2 epoch 1: loss 0.5301  val acc 0.8815  (38s)
+smallcnn_none_s2 epoch 2: loss 0.2473  val acc 0.9045  (74s)
+smallcnn_none_s2 epoch 3: loss 0.1911  val acc 0.8851  (108s)
+smallcnn_none_s2 epoch 4: loss 0.1676  val acc 0.9409  (141s)
+smallcnn_none_s2 epoch 5: loss 0.1479  val acc 0.9576  (174s)
+smallcnn_none_s2 epoch 6: loss 0.1364  val acc 0.9439  (208s)
+smallcnn_none_s2 epoch 7: loss 0.1253  val acc 0.9485  (241s)
+smallcnn_none_s2 epoch 8: loss 0.1158  val acc 0.9510  (274s)
+smallcnn_none_s2: early stop at epoch 8
+smallcnn_none_s2: best val acc 0.9576 at epoch 5
+smallcnn_colorjitter_s2 epoch 1: loss 0.8467  val acc 0.7608  (41s)
+smallcnn_colorjitter_s2 epoch 2: loss 0.4643  val acc 0.7816  (82s)
+smallcnn_colorjitter_s2 epoch 3: loss 0.3693  val acc 0.8702  (122s)
+smallcnn_colorjitter_s2 epoch 4: loss 0.3239  val acc 0.9260  (163s)
+smallcnn_colorjitter_s2 epoch 5: loss 0.2900  val acc 0.9310  (203s)
+smallcnn_colorjitter_s2 epoch 6: loss 0.2687  val acc 0.9495  (244s)
+smallcnn_colorjitter_s2 epoch 7: loss 0.2531  val acc 0.9500  (285s)
+smallcnn_colorjitter_s2 epoch 8: loss 0.2348  val acc 0.9524  (325s)
+smallcnn_colorjitter_s2 epoch 9: loss 0.2335  val acc 0.9515  (366s)
+smallcnn_colorjitter_s2 epoch 10: loss 0.2157  val acc 0.9398  (407s)
+smallcnn_colorjitter_s2: best val acc 0.9524 at epoch 8
+smallcnn_stain_s2 epoch 1: loss 0.7084  val acc 0.7878  (67s)
+smallcnn_stain_s2 epoch 2: loss 0.3659  val acc 0.9170  (131s)
+smallcnn_stain_s2 epoch 3: loss 0.3007  val acc 0.8764  (197s)
+smallcnn_stain_s2 epoch 4: loss 0.2590  val acc 0.8594  (261s)
+smallcnn_stain_s2 epoch 5: loss 0.2333  val acc 0.9213  (325s)
+smallcnn_stain_s2 epoch 6: loss 0.2175  val acc 0.7578  (389s)
+smallcnn_stain_s2 epoch 7: loss 0.2039  val acc 0.9365  (454s)
+smallcnn_stain_s2 epoch 8: loss 0.1889  val acc 0.9465  (518s)
+smallcnn_stain_s2 epoch 9: loss 0.1845  val acc 0.9514  (582s)
+smallcnn_stain_s2 epoch 10: loss 0.1706  val acc 0.9346  (648s)
+smallcnn_stain_s2: best val acc 0.9514 at epoch 9
+resnet18_none_s2 epoch 1: loss 0.1575  val acc 0.9760  (165s)
+resnet18_none_s2 epoch 2: loss 0.0550  val acc 0.9876  (339s)
+resnet18_none_s2 epoch 3: loss 0.0373  val acc 0.9871  (511s)
+resnet18_none_s2 epoch 4: loss 0.0311  val acc 0.9906  (682s)
+resnet18_none_s2 epoch 5: loss 0.0228  val acc 0.9907  (841s)
+resnet18_none_s2 epoch 6: loss 0.0211  val acc 0.9926  (999s)
+resnet18_none_s2 epoch 7: loss 0.0180  val acc 0.9933  (1157s)
+resnet18_none_s2 epoch 8: loss 0.0157  val acc 0.9933  (1320s)
+resnet18_none_s2 epoch 9: loss 0.0139  val acc 0.9903  (1475s)
+resnet18_none_s2 epoch 10: loss 0.0143  val acc 0.9929  (1631s)
+resnet18_none_s2: early stop at epoch 10
+resnet18_none_s2: best val acc 0.9933 at epoch 7
+resnet18_colorjitter_s2 epoch 1: loss 0.2649  val acc 0.9677  (163s)
+resnet18_colorjitter_s2 epoch 2: loss 0.1187  val acc 0.9755  (354s)
+resnet18_colorjitter_s2 epoch 3: loss 0.0895  val acc 0.9839  (552s)
+resnet18_colorjitter_s2 epoch 4: loss 0.0719  val acc 0.9866  (761s)
+resnet18_colorjitter_s2 epoch 5: loss 0.0635  val acc 0.9813  (966s)
+resnet18_colorjitter_s2 epoch 6: loss 0.0529  val acc 0.9861  (1178s)
+resnet18_colorjitter_s2 epoch 7: loss 0.0444  val acc 0.9898  (1391s)
+resnet18_colorjitter_s2 epoch 8: loss 0.0397  val acc 0.9882  (1598s)
+resnet18_colorjitter_s2 epoch 9: loss 0.0372  val acc 0.9889  (1798s)
+resnet18_colorjitter_s2 epoch 10: loss 0.0326  val acc 0.9899  (1996s)
+resnet18_colorjitter_s2: best val acc 0.9899 at epoch 10
+resnet18_stain_s2 epoch 1: loss 0.2291  val acc 0.9727  (264s)
+resnet18_stain_s2 epoch 2: loss 0.0968  val acc 0.9825  (484s)
+resnet18_stain_s2 epoch 3: loss 0.0699  val acc 0.9843  (694s)
+resnet18_stain_s2 epoch 4: loss 0.0544  val acc 0.9875  (934s)
+resnet18_stain_s2 epoch 5: loss 0.0437  val acc 0.9869  (1197s)
+resnet18_stain_s2 epoch 6: loss 0.0383  val acc 0.9887  (1462s)
+resnet18_stain_s2 epoch 7: loss 0.0346  val acc 0.9898  (1726s)
+resnet18_stain_s2 epoch 8: loss 0.0305  val acc 0.9893  (2003s)
+resnet18_stain_s2 epoch 9: loss 0.0282  val acc 0.9902  (2268s)
+resnet18_stain_s2 epoch 10: loss 0.0248  val acc 0.9889  (2536s)
+resnet18_stain_s2: best val acc 0.9902 at epoch 9
+wrote /Users/pravanramvijayabarath/ml/stain-shift-stress-test/results/csv/shift_magnitude.csv
+smallcnn_none_s0: clean 0.9163  robustness 0.7280
+smallcnn_none_s1: clean 0.9085  robustness 0.6799
+smallcnn_none_s2: clean 0.7884  robustness 0.5667
+smallcnn_colorjitter_s0: clean 0.8766  robustness 0.8511
+smallcnn_colorjitter_s1: clean 0.9180  robustness 0.8867
+smallcnn_colorjitter_s2: clean 0.9440  robustness 0.9041
+smallcnn_stain_s0: clean 0.9164  robustness 0.8709
+smallcnn_stain_s1: clean 0.9214  robustness 0.8914
+smallcnn_stain_s2: clean 0.9205  robustness 0.9058
+resnet18_none_s0: clean 0.9304  robustness 0.7111
+resnet18_none_s1: clean 0.9184  robustness 0.7187
+resnet18_none_s2: clean 0.9376  robustness 0.7416
+resnet18_colorjitter_s0: clean 0.9572  robustness 0.9097
+resnet18_colorjitter_s1: clean 0.9525  robustness 0.8999
+resnet18_colorjitter_s2: clean 0.9581  robustness 0.9085
+resnet18_stain_s0: clean 0.9535  robustness 0.9400
+resnet18_stain_s1: clean 0.9436  robustness 0.9267
+resnet18_stain_s2: clean 0.9364  robustness 0.9166
+W1107 11:00:32.412000 51575 .venv/lib/python3.14/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 4577.72it/s]
+[transformers] [1mViTModel LOAD REPORT[0m from: owkin/phikon
+Key                 | Status     |  | 
+--------------------+------------+--+-
+pooler.dense.weight | UNEXPECTED |  | 
+pooler.dense.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+linear probes use a stratified subset of 19998 training images
+  train19998_clean: 0/19998 (4s)
+  train19998_clean: 12800/19998 (179s)
+  val_clean: 0/10004 (4s)
+  train19998_stain_v0: 0/19998 (4s)
+  train19998_stain_v0: 12800/19998 (186s)
+  train19998_stain_v1: 0/19998 (4s)
+  train19998_stain_v1: 12800/19998 (175s)
+phikon_none_s0: val acc 0.9955
+phikon_none_s1: val acc 0.9951
+phikon_none_s2: val acc 0.9951
+phikon_stain_s0: val acc 0.9933
+phikon_stain_s1: val acc 0.9923
+phikon_stain_s2: val acc 0.9934
+  sweep batch 1/29 (293s)
+  sweep batch 2/29 (578s)
+  sweep batch 3/29 (782s)
+  sweep batch 4/29 (1002s)
+  sweep batch 5/29 (1235s)
+  sweep batch 6/29 (1468s)
+  sweep batch 7/29 (2644s)
+  sweep batch 8/29 (2799s)
+  sweep batch 9/29 (2954s)
+  sweep batch 10/29 (3108s)
+  sweep batch 11/29 (3263s)
+  sweep batch 12/29 (3417s)
+  sweep batch 13/29 (3571s)
+  sweep batch 14/29 (3726s)
+  sweep batch 15/29 (3880s)
+  sweep batch 16/29 (4034s)
+  sweep batch 17/29 (4189s)
+  sweep batch 18/29 (4343s)
+  sweep batch 19/29 (4498s)
+  sweep batch 20/29 (4652s)
+  sweep batch 21/29 (4807s)
+  sweep batch 22/29 (4961s)
+  sweep batch 23/29 (5115s)
+  sweep batch 24/29 (5269s)
+  sweep batch 25/29 (5426s)
+  sweep batch 26/29 (5585s)
+  sweep batch 27/29 (5746s)
+  sweep batch 28/29 (5906s)
+  sweep batch 29/29 (5914s)
+phikon_none_s0: clean 0.9623  robustness 0.9456
+phikon_none_s1: clean 0.9641  robustness 0.9502
+phikon_none_s2: clean 0.9614  robustness 0.9474
+phikon_stain_s0: clean 0.9726  robustness 0.9670
+phikon_stain_s1: clean 0.9731  robustness 0.9666
+phikon_stain_s2: clean 0.9735  robustness 0.9675
+smallcnn_none_s0: T=0.822  clean ECE 0.0273 -> 0.0185
+smallcnn_none_s1: T=0.880  clean ECE 0.0200 -> 0.0286
+smallcnn_none_s2: T=0.852  clean ECE 0.0722 -> 0.0925
+smallcnn_colorjitter_s0: T=0.983  clean ECE 0.0338 -> 0.0359
+smallcnn_colorjitter_s1: T=0.964  clean ECE 0.0259 -> 0.0292
+smallcnn_colorjitter_s2: T=0.934  clean ECE 0.0175 -> 0.0143
+smallcnn_stain_s0: T=0.828  clean ECE 0.0238 -> 0.0100
+smallcnn_stain_s1: T=0.849  clean ECE 0.0069 -> 0.0187
+smallcnn_stain_s2: T=0.991  clean ECE 0.0106 -> 0.0113
+resnet18_none_s0: T=1.025  clean ECE 0.0344 -> 0.0333
+resnet18_none_s1: T=1.029  clean ECE 0.0477 -> 0.0467
+resnet18_none_s2: T=1.110  clean ECE 0.0337 -> 0.0316
+resnet18_colorjitter_s0: T=1.138  clean ECE 0.0201 -> 0.0148
+resnet18_colorjitter_s1: T=1.077  clean ECE 0.0185 -> 0.0159
+resnet18_colorjitter_s2: T=1.195  clean ECE 0.0205 -> 0.0146
+resnet18_stain_s0: T=1.219  clean ECE 0.0258 -> 0.0201
+resnet18_stain_s1: T=1.128  clean ECE 0.0296 -> 0.0252
+resnet18_stain_s2: T=1.169  clean ECE 0.0357 -> 0.0300
+resnet18_none_s0: Grad-CAM done
+resnet18_stain_s0: Grad-CAM done
+smallcnn_none_s0: Grad-CAM done
+smallcnn_stain_s0: Grad-CAM done
+                  run           shift  flipped    n  cam_corr  nuclei_focus
+0    resnet18_none_s0    E only α=0.5    False  339  0.864903      0.274957
+1    resnet18_none_s0    E only α=0.5     True  111  0.377015      0.253892
+2    resnet18_none_s0    H only α=0.5    False  375  0.875466      0.273411
+3    resnet18_none_s0    H only α=0.5     True   75  0.261979      0.255661
+4    resnet18_none_s0           clean    False  450  1.000000      0.269615
+5    resnet18_none_s0    mild (α=0.7)    False  343  0.883591      0.274646
+6    resnet18_none_s0    mild (α=0.7)     True  107  0.339715      0.261662
+7    resnet18_none_s0  strong (α=0.5)    False  259  0.840959      0.283681
+8    resnet18_none_s0  strong (α=0.5)     True  191  0.440573      0.258277
+9   resnet18_stain_s0    E only α=0.5    False  436  0.981584      0.271543
+10  resnet18_stain_s0    E only α=0.5     True   14  0.063028      0.251404
+11  resnet18_stain_s0    H only α=0.5    False  425  0.926281      0.273131
+12  resnet18_stain_s0    H only α=0.5     True   25  0.259926      0.247871
+13  resnet18_stain_s0           clean    False  450  1.000000      0.271234
+14  resnet18_stain_s0    mild (α=0.7)    False  437  0.969189      0.272295
+15  resnet18_stain_s0    mild (α=0.7)     True   13  0.310518      0.252230
+16  resnet18_stain_s0  strong (α=0.5)    False  412  0.907043      0.273235
+17  resnet18_stain_s0  strong (α=0.5)     True   38  0.315837      0.247208
+18   smallcnn_none_s0    E only α=0.5    False  283  0.914182      0.295081
+19   smallcnn_none_s0    E only α=0.5     True  167  0.188988      0.263777
+20   smallcnn_none_s0    H only α=0.5    False  351  0.808650      0.286662
+21   smallcnn_none_s0    H only α=0.5     True   99  0.255115      0.289431
+22   smallcnn_none_s0           clean    False  450  1.000000      0.277609
+23   smallcnn_none_s0    mild (α=0.7)    False  319  0.896169      0.296878
+24   smallcnn_none_s0    mild (α=0.7)     True  131  0.125988      0.288367
+25   smallcnn_none_s0  strong (α=0.5)    False  219  0.781658      0.311636
+26   smallcnn_none_s0  strong (α=0.5)     True  231  0.213204      0.294083
+27  smallcnn_stain_s0    E only α=0.5    False  428  0.988671      0.292388
+28  smallcnn_stain_s0    E only α=0.5     True   22  0.383371      0.287399
+29  smallcnn_stain_s0    H only α=0.5    False  364  0.862979      0.289112
+30  smallcnn_stain_s0    H only α=0.5     True   86  0.252721      0.272499
+31  smallcnn_stain_s0           clean    False  450  1.000000      0.289444
+32  smallcnn_stain_s0    mild (α=0.7)    False  417  0.955306      0.291496
+33  smallcnn_stain_s0    mild (α=0.7)     True   33  0.329038      0.277667
+34  smallcnn_stain_s0  strong (α=0.5)    False  348  0.859771      0.293454
+35  smallcnn_stain_s0  strong (α=0.5)     True  102  0.217868      0.273479
+CRC-VAL-HE-7K.zip missing: skipping resize check, using bicubic
+resizing external data with: bicubic
+  Kather_texture_2016_image_tiles_5000.zip: 0/5000
+  Kather_texture_2016_image_tiles_5000.zip: 0/5000
+Traceback (most recent call last):
+  File "/Users/pravanramvijayabarath/ml/stain-shift-stress-test/experiments/real_shift.py", line 152, in <module>
+    main()
+    ~~~~^^
+  File "/Users/pravanramvijayabarath/ml/stain-shift-stress-test/experiments/real_shift.py", line 107, in main
+    nx, folders, _ = read_zip(NONORM_ZIP, 64, method)
+                     ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/pravanramvijayabarath/ml/stain-shift-stress-test/experiments/external_data.py", line 58, in read_zip
+    with zipfile.ZipFile(path) as zf:
+         ~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.8_2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/zipfile/__init__.py", line 1505, in __init__
+    self._RealGetContents()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.8_2/Frameworks/Python.framework/Versions/3.14/lib/python3.14/zipfile/__init__.py", line 1572, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file
+CRC-VAL-HE-7K.zip missing: skipping resize check, using bicubic
+resizing external data with: bicubic
+NONORM zip missing or incomplete: skipping the paired real-stain test
+smallcnn_none_s0: kather2016_64px 0.237, kather2016_scale_matched 0.219
+smallcnn_none_s1: kather2016_64px 0.089, kather2016_scale_matched 0.111
+smallcnn_none_s2: kather2016_64px 0.097, kather2016_scale_matched 0.115
+smallcnn_colorjitter_s0: kather2016_64px 0.540, kather2016_scale_matched 0.648
+smallcnn_colorjitter_s1: kather2016_64px 0.702, kather2016_scale_matched 0.762
+smallcnn_colorjitter_s2: kather2016_64px 0.578, kather2016_scale_matched 0.646
+smallcnn_stain_s0: kather2016_64px 0.404, kather2016_scale_matched 0.465
+smallcnn_stain_s1: kather2016_64px 0.370, kather2016_scale_matched 0.404
+smallcnn_stain_s2: kather2016_64px 0.445, kather2016_scale_matched 0.510
+resnet18_none_s0: kather2016_64px 0.231, kather2016_scale_matched 0.226
+resnet18_none_s1: kather2016_64px 0.155, kather2016_scale_matched 0.154
+resnet18_none_s2: kather2016_64px 0.229, kather2016_scale_matched 0.211
+resnet18_colorjitter_s0: kather2016_64px 0.674, kather2016_scale_matched 0.578
+resnet18_colorjitter_s1: kather2016_64px 0.574, kather2016_scale_matched 0.489
+resnet18_colorjitter_s2: kather2016_64px 0.630, kather2016_scale_matched 0.609
+resnet18_stain_s0: kather2016_64px 0.398, kather2016_scale_matched 0.307
+resnet18_stain_s1: kather2016_64px 0.420, kather2016_scale_matched 0.347
+resnet18_stain_s2: kather2016_64px 0.419, kather2016_scale_matched 0.315
+W1108 17:57:43.349000 27805 .venv/lib/python3.14/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 11234.74it/s]
+[transformers] [1mViTModel LOAD REPORT[0m from: owkin/phikon
+Key                 | Status     |  | 
+--------------------+------------+--+-
+pooler.dense.bias   | UNEXPECTED |  | 
+pooler.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+phikon_none_s0: kather2016_64px 0.664, kather2016_scale_matched 0.687
+phikon_none_s1: kather2016_64px 0.661, kather2016_scale_matched 0.696
+phikon_none_s2: kather2016_64px 0.652, kather2016_scale_matched 0.662
+phikon_stain_s0: kather2016_64px 0.762, kather2016_scale_matched 0.760
+phikon_stain_s1: kather2016_64px 0.753, kather2016_scale_matched 0.785
+phikon_stain_s2: kather2016_64px 0.748, kather2016_scale_matched 0.749
+kather2016_64px: Spearman(robustness, real acc) = 0.806; Spearman(clean acc, real acc) = 0.738  (n=24)
+kather2016_scale_matched: Spearman(robustness, real acc) = 0.736; Spearman(clean acc, real acc) = 0.640  (n=24)
+# Results
+
+Generated by `experiments/summarize.py`. Mean ± std over seeds 0, 1, 2. Accuracies in %.
+
+| Model | Training | Clean acc | Macro-F1 | Robustness score | H-sweep acc | E-sweep acc | Worst class (grid) |
+|---|---|---|---|---|---|---|---|
+| SmallCNN | No augmentation | 87.1 ± 7.2 | 83.3 ± 7.6 | 65.8 ± 8.3 | 77.5 ± 7.7 | 76.4 ± 8.0 | stroma (36%) |
+| SmallCNN | ColorJitter | 91.3 ± 3.4 | 88.4 ± 3.4 | 88.1 ± 2.7 | 88.8 ± 2.9 | 90.9 ± 3.3 | stroma (52%) |
+| SmallCNN | Stain augmentation | 91.9 ± 0.3 | 89.1 ± 1.0 | 88.9 ± 1.8 | 89.6 ± 1.4 | 91.7 ± 0.4 | stroma (50%) |
+| ResNet-18 | No augmentation | 92.9 ± 1.0 | 90.3 ± 1.6 | 72.4 ± 1.6 | 86.5 ± 1.4 | 80.8 ± 2.0 | stroma (27%) |
+| ResNet-18 | ColorJitter | 95.6 ± 0.3 | 93.8 ± 0.3 | 90.6 ± 0.5 | 92.4 ± 0.6 | 94.6 ± 0.3 | stroma (62%) |
+| ResNet-18 | Stain augmentation | 94.4 ± 0.9 | 92.3 ± 1.6 | 92.8 ± 1.2 | 93.5 ± 1.0 | 94.1 ± 1.0 | stroma (67%) |
+| Phikon (frozen) | No augmentation | 96.3 ± 0.1 | 94.5 ± 0.1 | 94.8 ± 0.2 | 95.2 ± 0.3 | 96.3 ± 0.1 | stroma (71%) |
+| Phikon (frozen) | Stain augmentation | 97.3 ± 0.0 | 95.9 ± 0.1 | 96.7 ± 0.0 | 97.0 ± 0.1 | 97.2 ± 0.0 | smooth muscle (81%) |
+
+## Pre-registered hypotheses
+
+**H1: Sharp drop beyond ±30%.** Verdict: **mixed**.
+- SmallCNN: H breaks at 0.60 / 1.30, E at 0.63 / 1.30 (mean over seeds; NaN = never within 0.5-1.5)
+- ResNet-18: H breaks at 0.50 / 1.40, E at 0.57 / 1.27 (mean over seeds; NaN = never within 0.5-1.5)
+- 3 of 8 breaking points fall within α = 0.7–1.3
+
+**H2: Hematoxylin shifts hurt more than eosin.** Verdict: **mixed**.
+- SmallCNN: mean acc over H sweep 77.5%, over E sweep 76.4% (E − H = -1.1 ± 1.0 pts)
+- ResNet-18: mean acc over H sweep 86.5%, over E sweep 80.8% (E − H = -5.7 ± 1.8 pts)
+- Phikon (frozen): mean acc over H sweep 95.2%, over E sweep 96.3% (E − H = +1.0 ± 0.1 pts)
+
+**H3: Stain augmentation substantially reduces the drop.** Verdict: **mixed**.
+- SmallCNN: robustness 65.8 → 88.9 (+23.1 pts), clean +4.8 pts
+- ResNet-18: robustness 72.4 → 92.8 (+20.4 pts), clean +1.6 pts
+- Phikon (frozen): robustness 94.8 → 96.7 (+1.9 pts), clean +1.0 pts
+
+**H4: Pretrained ResNet-18 is more robust than SmallCNN.** Verdict: **not supported**.
+- robustness SmallCNN 65.8 ± 8.3, ResNet-18 72.4 ± 1.6
+
+**H5: Models stay confidently wrong under shift.** Verdict: **supported**.
+- Spearman(accuracy, ECE) across shifts: -0.98 (mean over un-augmented CNN runs)
+- ECE clean 3.9% → strong shift 30.8% raw; 4.2% → 31.8% after temperature scaling
+- confidently wrong (conf > 0.9) at strong shift: 18.8% of all images
+
+**H6: Frozen pathology foundation model is more robust.** Verdict: **supported**.
+- Phikon robustness 94.8 ± 0.2 vs best CNN 72.4
+
+**H7: Simulated robustness predicts real-world robustness.** Verdict: **supported**.
+- kather2016_64px: Spearman ρ(robustness score, real accuracy) = 0.81; ρ(clean accuracy, real accuracy) = 0.74 (n = 24 models)
+- kather2016_scale_matched: Spearman ρ(robustness score, real accuracy) = 0.74; ρ(clean accuracy, real accuracy) = 0.64 (n = 24 models)
+
+## Real stain variation
+
+| Model | Training | Dataset | Accuracy |
+|---|---|---|---|
+| Phikon (frozen) | No augmentation | kather2016_64px | 65.9 ± 0.6 |
+| Phikon (frozen) | No augmentation | kather2016_scale_matched | 68.2 ± 1.8 |
+| Phikon (frozen) | Stain augmentation | kather2016_64px | 75.4 ± 0.7 |
+| Phikon (frozen) | Stain augmentation | kather2016_scale_matched | 76.5 ± 1.8 |
+| ResNet-18 | ColorJitter | kather2016_64px | 62.6 ± 5.0 |
+| ResNet-18 | ColorJitter | kather2016_scale_matched | 55.9 ± 6.2 |
+| ResNet-18 | No augmentation | kather2016_64px | 20.5 ± 4.3 |
+| ResNet-18 | No augmentation | kather2016_scale_matched | 19.7 ± 3.8 |
+| ResNet-18 | Stain augmentation | kather2016_64px | 41.2 ± 1.2 |
+| ResNet-18 | Stain augmentation | kather2016_scale_matched | 32.3 ± 2.1 |
+| SmallCNN | ColorJitter | kather2016_64px | 60.7 ± 8.5 |
+| SmallCNN | ColorJitter | kather2016_scale_matched | 68.5 ± 6.6 |
+| SmallCNN | No augmentation | kather2016_64px | 14.1 ± 8.3 |
+| SmallCNN | No augmentation | kather2016_scale_matched | 14.8 ± 6.1 |
+| SmallCNN | Stain augmentation | kather2016_64px | 40.7 ± 3.7 |
+| SmallCNN | Stain augmentation | kather2016_scale_matched | 46.0 ± 5.3 |
+wrote fig1_examples.png
+wrote fig0_training_curves.png
+wrote fig2_robustness_curves.png
+wrote fig3_heatmaps.png
+wrote fig4_augmentation.png
+wrote fig5_per_class.png
+wrote fig6_confusion.png
+wrote fig8_calibration.png
+wrote fig9_control.png
+wrote fig10_real_vs_simulated.png

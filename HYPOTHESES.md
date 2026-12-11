@@ -51,3 +51,14 @@ outside the test grid and far stronger than the ColorJitter baseline. ±0.02
 makes the two augmentations equally strong on average, so E3 compares the
 *kind* of colour change rather than its size. This was decided from image
 statistics only; no model had been evaluated.
+
+## Exploratory analysis 1 (2026-11-08, after the results were seen)
+
+**Not pre-registered.** On Kather 2016, ColorJitter models (about 61%)
+beat stain-augmented ones (about 41%), even though stain augmentation was
+as good or better on the simulated shifts. Real cross-site differences
+include more than dye amounts (brightness, saturation, scanner colour). To
+test that explanation, one extra variant was trained with the same
+settings: stain shift followed by ColorJitter ("Stain + ColorJitter"),
+2 architectures × 3 seeds. It is reported separately and does not change
+any verdict above.

@@ -1,0 +1,240 @@
+smallcnn_combined_s0 epoch 1: loss 0.9689  val acc 0.7797  (55s)
+smallcnn_combined_s0 epoch 2: loss 0.5726  val acc 0.8968  (110s)
+smallcnn_combined_s0 epoch 3: loss 0.4756  val acc 0.7816  (164s)
+smallcnn_combined_s0 epoch 4: loss 0.4133  val acc 0.9098  (218s)
+smallcnn_combined_s0 epoch 5: loss 0.3787  val acc 0.9011  (271s)
+smallcnn_combined_s0 epoch 6: loss 0.3526  val acc 0.9073  (327s)
+smallcnn_combined_s0 epoch 7: loss 0.3312  val acc 0.8880  (386s)
+smallcnn_combined_s0: early stop at epoch 7
+smallcnn_combined_s0: best val acc 0.9098 at epoch 4
+resnet18_combined_s0 epoch 1: loss 0.3165  val acc 0.9617  (219s)
+resnet18_combined_s0 epoch 2: loss 0.1566  val acc 0.9716  (428s)
+resnet18_combined_s0 epoch 3: loss 0.1236  val acc 0.9761  (646s)
+resnet18_combined_s0 epoch 4: loss 0.1030  val acc 0.9805  (849s)
+resnet18_combined_s0 epoch 5: loss 0.0906  val acc 0.9786  (1055s)
+resnet18_combined_s0 epoch 6: loss 0.0791  val acc 0.9809  (1334s)
+resnet18_combined_s0 epoch 7: loss 0.0695  val acc 0.9830  (1535s)
+resnet18_combined_s0 epoch 8: loss 0.0638  val acc 0.9816  (1807s)
+resnet18_combined_s0 epoch 9: loss 0.0571  val acc 0.9836  (2045s)
+resnet18_combined_s0 epoch 10: loss 0.0549  val acc 0.9865  (2268s)
+resnet18_combined_s0: best val acc 0.9865 at epoch 10
+smallcnn_combined_s1 epoch 1: loss 1.0177  val acc 0.8311  (65s)
+smallcnn_combined_s1 epoch 2: loss 0.5875  val acc 0.8262  (131s)
+smallcnn_combined_s1 epoch 3: loss 0.4728  val acc 0.8876  (199s)
+smallcnn_combined_s1 epoch 4: loss 0.4103  val acc 0.8775  (257s)
+smallcnn_combined_s1 epoch 5: loss 0.3728  val acc 0.8838  (321s)
+smallcnn_combined_s1 epoch 6: loss 0.3481  val acc 0.8851  (391s)
+smallcnn_combined_s1: early stop at epoch 6
+smallcnn_combined_s1: best val acc 0.8876 at epoch 3
+resnet18_combined_s1 epoch 1: loss 0.3163  val acc 0.9618  (199s)
+resnet18_combined_s1 epoch 2: loss 0.1583  val acc 0.9707  (439s)
+resnet18_combined_s1 epoch 3: loss 0.1257  val acc 0.9773  (662s)
+resnet18_combined_s1 epoch 4: loss 0.1035  val acc 0.9782  (878s)
+resnet18_combined_s1 epoch 5: loss 0.0869  val acc 0.9812  (1113s)
+resnet18_combined_s1 epoch 6: loss 0.0787  val acc 0.9804  (1335s)
+resnet18_combined_s1 epoch 7: loss 0.0700  val acc 0.9846  (1563s)
+resnet18_combined_s1 epoch 8: loss 0.0633  val acc 0.9844  (1809s)
+resnet18_combined_s1 epoch 9: loss 0.0583  val acc 0.9848  (2018s)
+resnet18_combined_s1 epoch 10: loss 0.0531  val acc 0.9885  (2209s)
+resnet18_combined_s1: best val acc 0.9885 at epoch 10
+smallcnn_combined_s2 epoch 1: loss 0.9793  val acc 0.8070  (48s)
+smallcnn_combined_s2 epoch 2: loss 0.5752  val acc 0.8883  (101s)
+smallcnn_combined_s2 epoch 3: loss 0.4717  val acc 0.8734  (155s)
+smallcnn_combined_s2 epoch 4: loss 0.4130  val acc 0.8910  (207s)
+smallcnn_combined_s2 epoch 5: loss 0.3723  val acc 0.9299  (261s)
+smallcnn_combined_s2 epoch 6: loss 0.3529  val acc 0.9326  (313s)
+smallcnn_combined_s2 epoch 7: loss 0.3327  val acc 0.9461  (366s)
+smallcnn_combined_s2 epoch 8: loss 0.3123  val acc 0.9182  (423s)
+smallcnn_combined_s2 epoch 9: loss 0.3006  val acc 0.9110  (476s)
+smallcnn_combined_s2 epoch 10: loss 0.2925  val acc 0.9334  (528s)
+smallcnn_combined_s2: early stop at epoch 10
+smallcnn_combined_s2: best val acc 0.9461 at epoch 7
+resnet18_combined_s2 epoch 1: loss 0.3195  val acc 0.9590  (220s)
+resnet18_combined_s2 epoch 2: loss 0.1591  val acc 0.9729  (443s)
+resnet18_combined_s2 epoch 3: loss 0.1267  val acc 0.9776  (657s)
+resnet18_combined_s2 epoch 4: loss 0.1020  val acc 0.9813  (868s)
+resnet18_combined_s2 epoch 5: loss 0.0899  val acc 0.9809  (1083s)
+resnet18_combined_s2 epoch 6: loss 0.0778  val acc 0.9800  (1882s)
+resnet18_combined_s2 epoch 7: loss 0.0692  val acc 0.9841  (2357s)
+resnet18_combined_s2 epoch 8: loss 0.0615  val acc 0.9813  (2601s)
+resnet18_combined_s2 epoch 9: loss 0.0580  val acc 0.9844  (2803s)
+resnet18_combined_s2 epoch 10: loss 0.0529  val acc 0.9835  (2993s)
+resnet18_combined_s2: best val acc 0.9844 at epoch 9
+smallcnn_none_s0: sweep exists, skipping
+smallcnn_none_s1: sweep exists, skipping
+smallcnn_none_s2: sweep exists, skipping
+smallcnn_colorjitter_s0: sweep exists, skipping
+smallcnn_colorjitter_s1: sweep exists, skipping
+smallcnn_colorjitter_s2: sweep exists, skipping
+smallcnn_stain_s0: sweep exists, skipping
+smallcnn_stain_s1: sweep exists, skipping
+smallcnn_stain_s2: sweep exists, skipping
+smallcnn_combined_s0: clean 0.9072  robustness 0.8800
+smallcnn_combined_s1: clean 0.8900  robustness 0.8660
+smallcnn_combined_s2: clean 0.9400  robustness 0.9249
+resnet18_none_s0: sweep exists, skipping
+resnet18_none_s1: sweep exists, skipping
+resnet18_none_s2: sweep exists, skipping
+resnet18_colorjitter_s0: sweep exists, skipping
+resnet18_colorjitter_s1: sweep exists, skipping
+resnet18_colorjitter_s2: sweep exists, skipping
+resnet18_stain_s0: sweep exists, skipping
+resnet18_stain_s1: sweep exists, skipping
+resnet18_stain_s2: sweep exists, skipping
+resnet18_combined_s0: clean 0.9330  robustness 0.9154
+resnet18_combined_s1: clean 0.9490  robustness 0.9388
+resnet18_combined_s2: clean 0.9546  robustness 0.9466
+smallcnn_none_s0: T=0.822  clean ECE 0.0273 -> 0.0185
+smallcnn_none_s1: T=0.880  clean ECE 0.0200 -> 0.0286
+smallcnn_none_s2: T=0.852  clean ECE 0.0722 -> 0.0925
+smallcnn_colorjitter_s0: T=0.983  clean ECE 0.0338 -> 0.0359
+smallcnn_colorjitter_s1: T=0.964  clean ECE 0.0259 -> 0.0292
+smallcnn_colorjitter_s2: T=0.934  clean ECE 0.0175 -> 0.0143
+smallcnn_stain_s0: T=0.828  clean ECE 0.0238 -> 0.0100
+smallcnn_stain_s1: T=0.849  clean ECE 0.0069 -> 0.0187
+smallcnn_stain_s2: T=0.991  clean ECE 0.0106 -> 0.0113
+smallcnn_combined_s0: T=0.857  clean ECE 0.0441 -> 0.0212
+smallcnn_combined_s1: T=0.912  clean ECE 0.0425 -> 0.0288
+smallcnn_combined_s2: T=0.818  clean ECE 0.0261 -> 0.0068
+resnet18_none_s0: T=1.025  clean ECE 0.0344 -> 0.0333
+resnet18_none_s1: T=1.029  clean ECE 0.0477 -> 0.0467
+resnet18_none_s2: T=1.110  clean ECE 0.0337 -> 0.0316
+resnet18_colorjitter_s0: T=1.138  clean ECE 0.0201 -> 0.0148
+resnet18_colorjitter_s1: T=1.077  clean ECE 0.0185 -> 0.0159
+resnet18_colorjitter_s2: T=1.195  clean ECE 0.0205 -> 0.0146
+resnet18_stain_s0: T=1.219  clean ECE 0.0258 -> 0.0201
+resnet18_stain_s1: T=1.128  clean ECE 0.0296 -> 0.0252
+resnet18_stain_s2: T=1.169  clean ECE 0.0357 -> 0.0300
+resnet18_combined_s0: T=1.108  clean ECE 0.0255 -> 0.0199
+resnet18_combined_s1: T=1.060  clean ECE 0.0236 -> 0.0219
+resnet18_combined_s2: T=1.176  clean ECE 0.0163 -> 0.0101
+CRC-VAL-HE-7K.zip missing: skipping resize check, using bicubic
+resizing external data with: bicubic
+NONORM zip missing or incomplete: skipping the paired real-stain test
+smallcnn_none_s0: kather2016_64px 0.237, kather2016_scale_matched 0.219
+smallcnn_none_s1: kather2016_64px 0.089, kather2016_scale_matched 0.111
+smallcnn_none_s2: kather2016_64px 0.097, kather2016_scale_matched 0.115
+smallcnn_colorjitter_s0: kather2016_64px 0.540, kather2016_scale_matched 0.648
+smallcnn_colorjitter_s1: kather2016_64px 0.702, kather2016_scale_matched 0.762
+smallcnn_colorjitter_s2: kather2016_64px 0.578, kather2016_scale_matched 0.646
+smallcnn_stain_s0: kather2016_64px 0.404, kather2016_scale_matched 0.465
+smallcnn_stain_s1: kather2016_64px 0.370, kather2016_scale_matched 0.404
+smallcnn_stain_s2: kather2016_64px 0.445, kather2016_scale_matched 0.510
+smallcnn_combined_s0: kather2016_64px 0.654, kather2016_scale_matched 0.742
+smallcnn_combined_s1: kather2016_64px 0.629, kather2016_scale_matched 0.757
+smallcnn_combined_s2: kather2016_64px 0.684, kather2016_scale_matched 0.805
+resnet18_none_s0: kather2016_64px 0.231, kather2016_scale_matched 0.226
+resnet18_none_s1: kather2016_64px 0.155, kather2016_scale_matched 0.154
+resnet18_none_s2: kather2016_64px 0.229, kather2016_scale_matched 0.211
+resnet18_colorjitter_s0: kather2016_64px 0.674, kather2016_scale_matched 0.578
+resnet18_colorjitter_s1: kather2016_64px 0.574, kather2016_scale_matched 0.489
+resnet18_colorjitter_s2: kather2016_64px 0.630, kather2016_scale_matched 0.609
+resnet18_stain_s0: kather2016_64px 0.398, kather2016_scale_matched 0.307
+resnet18_stain_s1: kather2016_64px 0.420, kather2016_scale_matched 0.347
+resnet18_stain_s2: kather2016_64px 0.419, kather2016_scale_matched 0.315
+resnet18_combined_s0: kather2016_64px 0.767, kather2016_scale_matched 0.720
+resnet18_combined_s1: kather2016_64px 0.798, kather2016_scale_matched 0.704
+resnet18_combined_s2: kather2016_64px 0.781, kather2016_scale_matched 0.741
+W1108 22:47:06.806000 40524 .venv/lib/python3.14/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights: 100%|██████████| 198/198 [00:00<00:00, 9439.44it/s]
+[transformers] [1mViTModel LOAD REPORT[0m from: owkin/phikon
+Key                 | Status     |  | 
+--------------------+------------+--+-
+pooler.dense.weight | UNEXPECTED |  | 
+pooler.dense.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+phikon_none_s0: kather2016_64px 0.664, kather2016_scale_matched 0.687
+phikon_none_s1: kather2016_64px 0.661, kather2016_scale_matched 0.696
+phikon_none_s2: kather2016_64px 0.652, kather2016_scale_matched 0.662
+phikon_stain_s0: kather2016_64px 0.762, kather2016_scale_matched 0.760
+phikon_stain_s1: kather2016_64px 0.753, kather2016_scale_matched 0.785
+phikon_stain_s2: kather2016_64px 0.748, kather2016_scale_matched 0.749
+kather2016_64px: Spearman(robustness, real acc) = 0.739; Spearman(clean acc, real acc) = 0.569  (n=30)
+kather2016_scale_matched: Spearman(robustness, real acc) = 0.608; Spearman(clean acc, real acc) = 0.383  (n=30)
+# Results
+
+Generated by `experiments/summarize.py`. Mean ± std over seeds 0, 1, 2. Accuracies in %.
+
+| Model | Training | Clean acc | Macro-F1 | Robustness score | H-sweep acc | E-sweep acc | Worst class (grid) |
+|---|---|---|---|---|---|---|---|
+| SmallCNN | No augmentation | 87.1 ± 7.2 | 83.3 ± 7.6 | 65.8 ± 8.3 | 77.5 ± 7.7 | 76.4 ± 8.0 | stroma (36%) |
+| SmallCNN | ColorJitter | 91.3 ± 3.4 | 88.4 ± 3.4 | 88.1 ± 2.7 | 88.8 ± 2.9 | 90.9 ± 3.3 | stroma (52%) |
+| SmallCNN | Stain augmentation | 91.9 ± 0.3 | 89.1 ± 1.0 | 88.9 ± 1.8 | 89.6 ± 1.4 | 91.7 ± 0.4 | stroma (50%) |
+| SmallCNN | Stain + ColorJitter | 91.2 ± 2.5 | 89.7 ± 2.5 | 89.0 ± 3.1 | 89.5 ± 3.0 | 91.1 ± 2.6 | stroma (63%) |
+| ResNet-18 | No augmentation | 92.9 ± 1.0 | 90.3 ± 1.6 | 72.4 ± 1.6 | 86.5 ± 1.4 | 80.8 ± 2.0 | stroma (27%) |
+| ResNet-18 | ColorJitter | 95.6 ± 0.3 | 93.8 ± 0.3 | 90.6 ± 0.5 | 92.4 ± 0.6 | 94.6 ± 0.3 | stroma (62%) |
+| ResNet-18 | Stain augmentation | 94.4 ± 0.9 | 92.3 ± 1.6 | 92.8 ± 1.2 | 93.5 ± 1.0 | 94.1 ± 1.0 | stroma (67%) |
+| ResNet-18 | Stain + ColorJitter | 94.6 ± 1.1 | 92.5 ± 1.5 | 93.4 ± 1.6 | 93.7 ± 1.5 | 94.4 ± 1.2 | stroma (73%) |
+| Phikon (frozen) | No augmentation | 96.3 ± 0.1 | 94.5 ± 0.1 | 94.8 ± 0.2 | 95.2 ± 0.3 | 96.3 ± 0.1 | stroma (71%) |
+| Phikon (frozen) | Stain augmentation | 97.3 ± 0.0 | 95.9 ± 0.1 | 96.7 ± 0.0 | 97.0 ± 0.1 | 97.2 ± 0.0 | smooth muscle (81%) |
+
+*Stain + ColorJitter* was added on 2026-11-08, after the results above were seen. It is exploratory, not part of the pre-registered study.
+
+## Pre-registered hypotheses
+
+**H1: Sharp drop beyond ±30%.** Verdict: **mixed**.
+- SmallCNN: H breaks at 0.60 / 1.30, E at 0.63 / 1.30 (mean over seeds; NaN = never within 0.5-1.5)
+- ResNet-18: H breaks at 0.50 / 1.40, E at 0.57 / 1.27 (mean over seeds; NaN = never within 0.5-1.5)
+- 3 of 8 breaking points fall within α = 0.7–1.3
+
+**H2: Hematoxylin shifts hurt more than eosin.** Verdict: **mixed**.
+- SmallCNN: mean acc over H sweep 77.5%, over E sweep 76.4% (E − H = -1.1 ± 1.0 pts)
+- ResNet-18: mean acc over H sweep 86.5%, over E sweep 80.8% (E − H = -5.7 ± 1.8 pts)
+- Phikon (frozen): mean acc over H sweep 95.2%, over E sweep 96.3% (E − H = +1.0 ± 0.1 pts)
+
+**H3: Stain augmentation substantially reduces the drop.** Verdict: **mixed**.
+- SmallCNN: robustness 65.8 → 88.9 (+23.1 pts), clean +4.8 pts
+- ResNet-18: robustness 72.4 → 92.8 (+20.4 pts), clean +1.6 pts
+- Phikon (frozen): robustness 94.8 → 96.7 (+1.9 pts), clean +1.0 pts
+
+**H4: Pretrained ResNet-18 is more robust than SmallCNN.** Verdict: **not supported**.
+- robustness SmallCNN 65.8 ± 8.3, ResNet-18 72.4 ± 1.6
+
+**H5: Models stay confidently wrong under shift.** Verdict: **supported**.
+- Spearman(accuracy, ECE) across shifts: -0.98 (mean over un-augmented CNN runs)
+- ECE clean 3.9% → strong shift 30.8% raw; 4.2% → 31.8% after temperature scaling
+- confidently wrong (conf > 0.9) at strong shift: 18.8% of all images
+
+**H6: Frozen pathology foundation model is more robust.** Verdict: **supported**.
+- Phikon robustness 94.8 ± 0.2 vs best CNN 72.4
+
+**H7: Simulated robustness predicts real-world robustness.** Verdict: **supported**.
+- kather2016_64px: Spearman ρ(robustness score, real accuracy) = 0.74; ρ(clean accuracy, real accuracy) = 0.57 (n = 30 models)
+- kather2016_scale_matched: Spearman ρ(robustness score, real accuracy) = 0.61; ρ(clean accuracy, real accuracy) = 0.38 (n = 30 models)
+
+## Real stain variation
+
+| Model | Training | Dataset | Accuracy |
+|---|---|---|---|
+| Phikon (frozen) | No augmentation | kather2016_64px | 65.9 ± 0.6 |
+| Phikon (frozen) | No augmentation | kather2016_scale_matched | 68.2 ± 1.8 |
+| Phikon (frozen) | Stain augmentation | kather2016_64px | 75.4 ± 0.7 |
+| Phikon (frozen) | Stain augmentation | kather2016_scale_matched | 76.5 ± 1.8 |
+| ResNet-18 | ColorJitter | kather2016_64px | 62.6 ± 5.0 |
+| ResNet-18 | ColorJitter | kather2016_scale_matched | 55.9 ± 6.2 |
+| ResNet-18 | Stain + ColorJitter | kather2016_64px | 78.2 ± 1.5 |
+| ResNet-18 | Stain + ColorJitter | kather2016_scale_matched | 72.1 ± 1.9 |
+| ResNet-18 | No augmentation | kather2016_64px | 20.5 ± 4.3 |
+| ResNet-18 | No augmentation | kather2016_scale_matched | 19.7 ± 3.8 |
+| ResNet-18 | Stain augmentation | kather2016_64px | 41.2 ± 1.2 |
+| ResNet-18 | Stain augmentation | kather2016_scale_matched | 32.3 ± 2.1 |
+| SmallCNN | ColorJitter | kather2016_64px | 60.7 ± 8.5 |
+| SmallCNN | ColorJitter | kather2016_scale_matched | 68.5 ± 6.6 |
+| SmallCNN | Stain + ColorJitter | kather2016_64px | 65.6 ± 2.8 |
+| SmallCNN | Stain + ColorJitter | kather2016_scale_matched | 76.8 ± 3.3 |
+| SmallCNN | No augmentation | kather2016_64px | 14.1 ± 8.3 |
+| SmallCNN | No augmentation | kather2016_scale_matched | 14.8 ± 6.1 |
+| SmallCNN | Stain augmentation | kather2016_64px | 40.7 ± 3.7 |
+| SmallCNN | Stain augmentation | kather2016_scale_matched | 46.0 ± 5.3 |
+wrote fig1_examples.png
+wrote fig0_training_curves.png
+wrote fig2_robustness_curves.png
+wrote fig3_heatmaps.png
+wrote fig4_augmentation.png
+wrote fig5_per_class.png
+wrote fig6_confusion.png
+wrote fig8_calibration.png
+wrote fig9_control.png
+wrote fig10_real_vs_simulated.png

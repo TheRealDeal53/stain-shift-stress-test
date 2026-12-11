@@ -4,7 +4,7 @@
 
 An open-source tool (`stainshift`) and a pre-registered study on colorectal cancer histology (PathMNIST).
 
-<!-- RESULTS-HEADLINE -->
+**Result:** stain augmentation raised ResNet-18's accuracy under simulated stain shift from 72.4% to 92.8%. On real images from an independent patient cohort (Kather 2016), it lifted accuracy from 20.5% to 41.2%, plain ColorJitter reached 62.6%, and combining the two reached 78.2% (exploratory).
 
 ![What the shifts look like](results/figures/fig1_examples.png)
 
@@ -21,7 +21,7 @@ PathMNIST is a clean test bed for this. Its training images (NCT-CRC-HE-100K) we
 ## Quick start
 
 ```bash
-pip install git+https://github.com/<you>/stain-shift-stress-test   # or: pip install -e .
+pip install git+https://github.com/TheRealDeal53/stain-shift-stress-test   # or: pip install -e .
 ```
 
 ```python
@@ -70,7 +70,29 @@ Hypotheses and every metric definition were **written down and committed before 
 
 Experiments: **E1** baseline · **E2** shift sweep · **E3** augmentation · **E4** Grad-CAM · **E5** calibration · **E6** foundation model · **E7** real-world validation.
 
-<!-- RESULTS-BODY -->
+## Results
+
+Mean over 3 seeds; full tables with ± std in [`results/RESULTS.md`](results/RESULTS.md).
+
+| Model | Training | Clean acc | Robustness score | Kather 2016 (real) |
+|---|---|---|---|---|
+| SmallCNN | none | 87.1 | 65.8 | 14.1 |
+| SmallCNN | stain | 91.9 | 88.9 | 40.7 |
+| SmallCNN | ColorJitter | 91.3 | 88.1 | 60.7 |
+| ResNet-18 | none | 92.9 | 72.4 | 20.5 |
+| ResNet-18 | stain | 94.4 | 92.8 | 41.2 |
+| ResNet-18 | ColorJitter | 95.6 | 90.6 | 62.6 |
+| ResNet-18 | stain + ColorJitter* | 94.6 | 93.4 | 78.2 |
+| Phikon (frozen) | none | 96.3 | 94.8 | 65.9 |
+| Phikon (frozen) | stain | 97.3 | 96.7 | 75.4 |
+
+\* Added after the pre-registered results were seen; exploratory.
+
+- Without colour augmentation, models lose up to 27 points under stain shift and stay confidently wrong; temperature scaling fitted on clean data doesn't fix it.
+- Stain augmentation wins on simulated shifts, but on real cross-cohort data generic ColorJitter does better. Real variation is more than dye amount.
+- Simulated robustness predicts real-cohort accuracy fairly well (Spearman ρ = 0.74 across 30 models).
+
+![Augmentation results](results/figures/fig4_augmentation.png)
 
 ## Reproduce
 
@@ -82,7 +104,7 @@ python experiments/download_data.py         # PathMNIST + external datasets (~13
 bash experiments/run_all.sh                 # trains 18 CNNs + 6 probes, runs E1–E7, writes results/
 ```
 
-On an Apple M4 (MPS), the full run takes roughly <!-- RUNTIME --> hours. Every step skips work that's already done.
+The full run takes several hours on an Apple M4 (MPS). Every step skips work that's already done.
 
 ## Repository layout
 
@@ -131,7 +153,7 @@ I designed the study and its hypotheses, and wrote the code with the help of an 
 @software{stain_shift_stress_test_2026,
   title  = {Stain Shift Stress Test: measuring pathology classifier robustness to H\&E stain variation},
   year   = {2026},
-  url    = {https://github.com/<you>/stain-shift-stress-test}
+  url    = {https://github.com/TheRealDeal53/stain-shift-stress-test}
 }
 ```
 
